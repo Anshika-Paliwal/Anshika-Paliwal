@@ -10,11 +10,11 @@
 
 <hr>
 
-👀 I’m Interested in Frontend Web Development.
+👀 I’m Interested in knowing how models actually work.
 
-🌱 Currently learning React Native(iOS and Android App Dev.) and recently developed interest in writing technical blogs.
+🌱 Currently learning about how to make RAG applications perform better and recently developed my first RAG Application.
 
-🙃 Looking to collaborate on Dev. related opportunities.
+🙃 I am open to work and specifically looking for the mentioned roles: AI Engineer, Forward Deployed Engineer.
 
 💁‍♀️ My portfolio is available at - 
 <a href="https://t.co/MAwU4YLtA8" target="_blank">Anshika Paliwal Portfolio</a>
