@@ -1,4 +1,4 @@
-👋 Hi! I’m <a href="https://github.com/Anshika-Paliwal">Anshika Paliwal. 👩‍💻</a> Nice to see you here.
+👋 Hi! I’m Anshika Paliwal.👩‍💻
 
 <br>
 
@@ -10,13 +10,13 @@
 
 <hr>
 
-👀 I’m Interested in knowing how models actually work.
+👀 I’m currently obsessed with AI Engineering.
 
-🌱 Currently learning about how to make RAG applications perform better and recently developed my first RAG Application.
+🌱 Learning about how to make RAG applications perform better and recently developed my first RAG application.
 
 🙃 I am open to work and specifically looking for the mentioned roles: AI Engineer, Forward Deployed Engineer.
 
-💁‍♀️ My portfolio is available at - 
+💁‍♀️ My portfolio(currently working on updating it) is available at - 
 <a href="https://t.co/MAwU4YLtA8" target="_blank">Anshika Paliwal Portfolio</a>
 
 📫 Reach me out here: 
